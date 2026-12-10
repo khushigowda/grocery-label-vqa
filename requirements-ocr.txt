@@ -1,0 +1,11 @@
+# Environment "paddle-ocr": only used by ocr/ocr_cache_paddle.py
+# Tested with Python 3.10, Windows, NVIDIA RTX 4060 (8 GB)
+# paddlepaddle-gpu may need Paddle's own index for your CUDA version:
+# see https://www.paddlepaddle.org.cn/en/install/quick
+
+paddlepaddle-gpu==3.3.1
+paddleocr==3.7.0
+paddlex==3.7.2
+opencv-contrib-python==4.10.0.84
+numpy==2.2.6
+pillow==12.3.0

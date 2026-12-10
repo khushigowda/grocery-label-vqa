@@ -1,0 +1,37 @@
+# Data (re-creatable by running the scripts)
+data/hf_cache/
+data/images/
+data/nutritionqa.jsonl
+data/check.py
+data/inspect_data.py
+
+# Old OCR cache
+ocr/cache/
+
+# Outputs: ignore everything except what we publish
+outputs/*
+!outputs/.gitkeep
+!outputs/overrides.json
+!outputs/results_table.csv
+!outputs/figures/
+!outputs/*_nutritionqa*.json
+
+# Debug and scratch
+eval/check_008.py
+eval/check_consistency.py
+eval/diff_runs.py
+.vscode/
+notebooks/
+configs/
+
+hf_home/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+.DS_Store
+*.pt
+*.safetensors
+ocr/_tmp.png

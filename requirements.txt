@@ -1,0 +1,16 @@
+# Environment "grocery-label": baselines, scoring, plots
+# Tested with Python 3.10, Windows, NVIDIA RTX 4060 (8 GB), CUDA 12.4 wheels
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+torch==2.6.0+cu124
+torchvision==0.21.0+cu124
+transformers==5.20.2
+accelerate==1.15.0
+bitsandbytes==0.50.2
+datasets==5.2.0
+easyocr==1.7.2
+numpy==2.2.6
+pandas==2.3.3
+pillow==12.3.0
+matplotlib==3.10.9
+PyYAML==6.0.4
