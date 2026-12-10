@@ -15,7 +15,7 @@ def short(s):
     low = s.lower()
     eng = "Paddle" if "paddle" in low else ("Easy" if "easyocr" in low else "")
     if s.startswith("ocr_llm"):
-        model = "4B text" if "4B text" in s else "VL text"
+        model = "VL text" if "VL" in s else "4B text"
         return f"ocr_llm ({eng}, {model})"
     if s.startswith("ocr_vlm"):
         return f"ocr_vlm ({eng})"
