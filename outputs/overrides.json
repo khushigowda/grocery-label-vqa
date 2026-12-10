@@ -1,0 +1,18 @@
+{
+ "035_des|May contain: Eggs; Peanuts": 1,
+ "035_des|May contain: eggs, peanuts": 1,
+ "008_des|0%": 1,
+ "028_des|0g": 1,
+ "047_des|0%": 1,
+ "020_rea|Each bottle provides 32mg of Vitamin C. Three bottles provide 96mg. The label states the % Daily Value for Vitamin C is 35%. Since 96mg is more than 35% of the daily value, you do not need other sources of Vitamin C.": 1,
+ "045_des|No. Not stated on the label.": 1,
+ "025_des|0mcg": 1,
+ "025_des|0 mg": 1,
+ "025_des|0 mcg": 1,
+ "014_rea|1. The label states: \"Added Sugars: 14% DV\" and \"Total Sugars: 21g (14% DV)\".\n2. The serving size is 1 bar (240g), and each bar contains 14% of the daily value of sugar.\n3. If one bar provides 14% DV of sugar, then 10 bars provide 10 × 14% = 140% DV of sugar.\n4. Since 140% > 100%, taking 10 bars will exceed the daily value of sugar": 1,
+ "024_des|Yes, the sodium exceeds the advised daily value.  \nSodium: 5180 mg, which is 46% of the daily value.  \nNot stated on the label.": 1,
+ "028_des|Yes, it contains fat. The label lists \"Total Fat\" with a value of \"Og\", which is likely a recognition error for \"0g\". However, since the label states \"Total Fat Og\" and the value is \"0g\", it indicates no fat. \n\nFinal answer: No.": 1,
+ "028_rea|No. Total Sugars is 21g, and Added Sugars is also 21g. Since all sugars are accounted for by added sugars, the answer is yes.  \n\nYes.": 1,
+ "037_rea|Yes, you can eat this if you are allergic to nuts, as the label lists peanuts as an ingredient but does not state that other nuts are present. However, the label explicitly states: \"CONTAINS WHEAT, MILK AND PEANUTS\", which means it contains peanuts. Therefore, if you are allergic to nuts, you should not eat this product.\n\nAnswer: No.": 1,
+ "047_des|Yes, there is added sugar. The label states \"Total Sugars 2g\" and \"Added Sugars 0g\", which indicates that there is no added sugar. \n\nFinal answer: No.": 1
+}

@@ -1,0 +1,8 @@
+﻿run,n,acc_all,acc_desc,acc_reas,lat_median,cost_median,tokens_mean,ocr_mean,overrides
+vlm (image only) | Qwen3-VL-4B-Instruct | prompt image | 1280px,100,61.0,92.0,30.0,1.98,1.98,1279,-,1
+ocr_llm (OCR text only) | Qwen3-4B-Instruct-2507 | easyocr | prompt ocr,100,31.0,48.0,14.0,0.8,3.03,617,2.27,2
+ocr_llm (OCR text only) [text-only same VL weights] | Qwen3-VL-4B-Instruct | easyocr | prompt ocr,100,40.0,62.0,18.0,0.56,2.61,617,2.27,1
+ocr_llm (OCR text only) | Qwen3-4B-Instruct-2507 | paddle | prompt ocr,100,62.0,86.0,38.0,0.68,1.49,516,0.79,7
+ocr_llm (OCR text only) [text-only same VL weights] | Qwen3-VL-4B-Instruct | paddle | prompt ocr,100,60.0,88.0,32.0,0.55,1.38,516,0.79,1
+ocr_vlm (image + OCR text) | Qwen3-VL-4B-Instruct | easyocr | prompt image | 1280px,100,60.0,92.0,28.0,2.68,4.77,1775,2.27,1
+ocr_vlm (image + OCR text) | Qwen3-VL-4B-Instruct | paddle | prompt image | 1280px,100,65.0,94.0,36.0,2.25,3.04,1674,0.79,1
